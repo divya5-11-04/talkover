@@ -18,7 +18,7 @@ jobs:
           - {name: livekit, setup: livekit}
           - {name: livekit-hold, setup: livekit-hold}
           # Proposed fixes for pipecat-ai/pipecat#6383, pinned to the commits tested.
-          - {name: pipecat-pr6623, setup: pipecat, sha: 04042c24f65aa51ae63565102baaf4dbd51dd4f1}
+          - {name: pipecat-pr6623, setup: pipecat, sha: 04042c24f65aa51ae63565102baaf4dbd51dd4f1, base: v1.19.0}
           - {name: pipecat-pr6693, setup: pipecat, sha: bdf1e5fef20f209b8cff4d5712b65382669d5baa}
     steps:
       - uses: actions/checkout@v4
@@ -29,10 +29,16 @@ jobs:
           cache-dependency-path: pyproject.toml
       - run: pip install -e ".[pipecat,livekit]"
       - if: matrix.sha
+        env:
+          SHA: ${{ matrix.sha }}
+          BASE: ${{ matrix.base }}
         run: |
           git init -q pc && cd pc
-          git fetch -q --filter=blob:none --tags https://github.com/pipecat-ai/pipecat.git ${{ matrix.sha }}
-          git checkout -q FETCH_HEAD
+          git config user.name ci && git config user.email ci@example.invalid
+          git fetch -q --filter=blob:none --tags https://github.com/pipecat-ai/pipecat.git $SHA
+          # A branch cut from an old release is merged onto the current one first.
+          if [ -n "$BASE" ]; then git checkout -q "$BASE" && git merge -q --no-edit "$SHA"
+          else git checkout -q "$SHA"; fi
           pip install ".[openai]"
       # Exit code 1 means the sweep found a problem, which is a result and not an error.
       - run: |
@@ -48,6 +54,7 @@ jobs:
   real-model:
     name: ${{ matrix.model }} after ${{ matrix.name }}
     needs: sweep
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
