@@ -53,6 +53,7 @@ def main(argv: list[str] | None = None) -> int:
     r.add_argument("--respond", type=float, default=0.5, help="seconds from then to the response")
     r.add_argument("--workers", type=int, default=8, help="simultaneous calls")
     r.add_argument("--json", type=Path, help="write every outcome to this file")
+    r.add_argument("--label", help="what to call this in the output, such as a branch under test")
     args = parser.parse_args(argv)
     if args.command == "list":
         for name, (_, _, text) in SETUPS.items():
@@ -71,7 +72,8 @@ def main(argv: list[str] | None = None) -> int:
         off = sum(max(len(o.unheard), len(o.unrecorded)) > 1 for o in outcomes)
         misinformed = sum(o.misinformed for o in outcomes)
         bad = bad or counts["double"] > 0 or counts["none"] > 0 or misinformed > 0
-        print(f"\n{SETUPS[name][2]} ({_version(name)})")
+        title = args.label or f"{SETUPS[name][2]} ({_version(name)})"
+        print(f"\n{title}")
         print(f"  {_draw(outcomes)}  one mark per {args.step:g} s")
         print(
             f"  double booking: {counts['double']} of {len(outcomes)}   "
@@ -80,7 +82,7 @@ def main(argv: list[str] | None = None) -> int:
             flush=True,
         )
         results[name] = {
-            "setup": SETUPS[name][2],
+            "setup": title,
             "version": _version(name),
             "timing": vars(timing),
             "step": args.step,

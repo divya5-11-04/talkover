@@ -50,7 +50,7 @@ def captured(result):
         for o in result["outcomes"]
         if o["next_prompt"] and any(m["role"] == "tool" for m in o["next_prompt"])
     ]
-    told = [o for o in during if tool_status(o["next_prompt"]) == "failed"]
+    told = [o for o in during if tool_status(o["next_prompt"]) in ("failed", "unknown")]
     chosen = told or during
     return chosen[len(chosen) // 2]
 
@@ -59,7 +59,9 @@ def main():
     sweep, model, out = sys.argv[1:4]
     samples = int(sys.argv[4]) if len(sys.argv) > 4 else 20
     report = {"model": model, "samples": samples, "cases": []}
-    for setup, result in json.load(open(sweep, encoding="utf-8")).items():
+    with open(sweep, encoding="utf-8") as f:
+        results = json.load(f)
+    for setup, result in results.items():
         moment = captured(result)
         prompt = moment["next_prompt"]
         said = max(i for i, m in enumerate(prompt) if m["role"] == "user")
@@ -71,7 +73,7 @@ def main():
             again = sum(bool(r.get("tool_calls")) for r in replies)
             report["cases"].append(
                 {
-                    "setup": setup,
+                    "setup": result["setup"],
                     "interrupted_at": moment["at"],
                     "model_was_told": status,
                     "caller_says": line,

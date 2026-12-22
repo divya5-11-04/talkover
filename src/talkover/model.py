@@ -14,7 +14,8 @@ class Reply:
 
 
 def tool_status(messages: list[dict]) -> str:
-    """What these messages say about the booking: confirmed, running, failed or absent.
+    """What these messages say about the booking: confirmed, running, unknown,
+    failed or absent.
 
     Any confirmation wins. Otherwise the latest statement counts.
     """
@@ -25,7 +26,9 @@ def tool_status(messages: list[dict]) -> str:
         if '"confirmed"' in low or "'confirmed'" in low:
             return "confirmed"
         if m["role"] == "tool" or "tool_call_id" in low:
-            if "cancel" in low or "error" in low or "did not complete" in low:
+            if "unknown" in low:
+                status = "unknown"
+            elif "cancel" in low or "error" in low or "did not complete" in low:
                 status = "failed"
             else:
                 status = "running"
@@ -38,6 +41,9 @@ def scripted_reply(messages: list[dict]) -> Reply:
         return Reply("Your table for two is booked for seven tonight.")
     if status == "running":
         return Reply("Still working on that booking.")
+    if status == "unknown":
+        # The careful answer. scripts/ask_model.py measures what real models do.
+        return Reply("I am not sure that went through. Let me check.")
     return Reply("One moment while I book that for you.", ARGS)
 
 

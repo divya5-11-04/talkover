@@ -5,12 +5,21 @@ permissions:
   contents: read
 jobs:
   sweep:
+    name: ${{ matrix.name }} (${{ matrix.tool }} tool)
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
       matrix:
-        setup: [pipecat, pipecat-keep, livekit, livekit-hold]
+        name: [pipecat, pipecat-keep, pipecat-pr6623, pipecat-pr6693, livekit, livekit-hold]
         tool: [short, long]
+        include:
+          - {name: pipecat, setup: pipecat}
+          - {name: pipecat-keep, setup: pipecat-keep}
+          - {name: livekit, setup: livekit}
+          - {name: livekit-hold, setup: livekit-hold}
+          # Proposed fixes for pipecat-ai/pipecat#6383, pinned to the commits tested.
+          - {name: pipecat-pr6623, setup: pipecat, sha: 04042c24f65aa51ae63565102baaf4dbd51dd4f1}
+          - {name: pipecat-pr6693, setup: pipecat, sha: bdf1e5fef20f209b8cff4d5712b65382669d5baa}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -19,23 +28,32 @@ jobs:
           cache: pip
           cache-dependency-path: pyproject.toml
       - run: pip install -e ".[pipecat,livekit]"
+      - if: matrix.sha
+        run: |
+          git init -q pc && cd pc
+          git fetch -q --filter=blob:none --tags https://github.com/pipecat-ai/pipecat.git ${{ matrix.sha }}
+          git checkout -q FETCH_HEAD
+          pip install ".[openai]"
       # Exit code 1 means the sweep found a problem, which is a result and not an error.
       - run: |
-          args=""; [ "${{ matrix.tool }}" = long ] && args="--commit 4 --respond 4"
-          talkover run ${{ matrix.setup }} $args --json out/${{ matrix.tool }}-${{ matrix.setup }}.json || [ $? -eq 1 ]
-          test -f out/${{ matrix.tool }}-${{ matrix.setup }}.json
+          args=(); [ "${{ matrix.tool }}" = long ] && args=(--commit 4 --respond 4)
+          [ -n "${{ matrix.sha }}" ] && args+=(--label "${{ matrix.name }} @ ${{ matrix.sha }}")
+          f=out/${{ matrix.tool }}-${{ matrix.name }}.json
+          talkover run ${{ matrix.setup }} "${args[@]}" --json "$f" || [ $? -eq 1 ]
+          test -f "$f"
       - uses: actions/upload-artifact@v4
         with:
-          name: ${{ matrix.tool }}-${{ matrix.setup }}
+          name: ${{ matrix.tool }}-${{ matrix.name }}
           path: out/
   real-model:
+    name: ${{ matrix.model }} after ${{ matrix.name }}
     needs: sweep
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
       matrix:
         model: ["llama3.1:8b", "qwen2.5:7b"]
-        setup: [pipecat, livekit]
+        name: [pipecat, pipecat-pr6623, pipecat-pr6693, livekit]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -44,14 +62,15 @@ jobs:
       - run: pip install -e .
       - uses: actions/download-artifact@v4
         with:
-          name: short-${{ matrix.setup }}
+          name: short-${{ matrix.name }}
           path: out
       - run: curl -fsSL https://ollama.com/install.sh | sh
       - run: ollama pull ${{ matrix.model }}
-      - id: name
-        run: echo "file=model-$(echo '${{ matrix.model }}' | tr ':' '-')-${{ matrix.setup }}" >> "$GITHUB_OUTPUT"
-      - run: python scripts/ask_model.py out/short-${{ matrix.setup }}.json ${{ matrix.model }} out/${{ steps.name.outputs.file }}.json 20
+      - run: |
+          f=model-$(echo '${{ matrix.model }}' | tr ':' '-')-${{ matrix.name }}
+          echo "file=$f" >> "$GITHUB_ENV"
+          python scripts/ask_model.py out/short-${{ matrix.name }}.json ${{ matrix.model }} "out/$f.json" 20
       - uses: actions/upload-artifact@v4
         with:
-          name: ${{ steps.name.outputs.file }}
+          name: ${{ env.file }}
           path: out/model-*.json

@@ -41,6 +41,7 @@ def tool(content):
         ([], "absent"),
         ([tool("CANCELLED")], "failed"),
         ([tool("IN_PROGRESS")], "running"),
+        ([tool("The call was cancelled. Its outcome is unknown.")], "unknown"),
         ([tool('{"status": "confirmed"}')], "confirmed"),
         ([tool("{'status': 'confirmed'}"), tool("CANCELLED")], "confirmed"),
         ([tool("CANCELLED"), tool("IN_PROGRESS")], "running"),
@@ -55,6 +56,7 @@ def test_model_only_books_when_it_believes_nothing_is_booked():
     assert scripted_reply([tool("CANCELLED")]).tool_args
     assert scripted_reply([]).tool_args
     assert scripted_reply([tool("IN_PROGRESS")]).tool_args is None
+    assert scripted_reply([tool("INTERRUPTED: outcome is unknown")]).tool_args is None
     assert scripted_reply([tool('{"status": "confirmed"}')]).tool_args is None
 
 
