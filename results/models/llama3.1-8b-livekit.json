@@ -1,0 +1,216 @@
+{
+ "model": "llama3.1:8b",
+ "samples": 20,
+ "cases": [
+  {
+   "setup": "LiveKit Agents, default tool settings (livekit-agents 1.9.6)",
+   "interrupted_at": 2.4,
+   "model_was_told": "{'status': 'confirmed', 'reference': 'R1'}",
+   "caller_says": "Hello? Are you still there?",
+   "booked_again": 0,
+   "replies": [
+    "assistant\n\nI'm still here. I have confirmed your booking for two people at 7:00 PM tonight. The reference number for your booking is R1.",
+    "assistant\n\nYes, I'm here. Your table has been confirmed, and the reference number is R1. Would you like to make any changes or add anything else to your booking?",
+    "assistant\n\nYes, I'm still here. I've confirmed your table booking for two people at 7:00 PM tonight. Your reference number is R1, so if you need to make any changes or cancellations, just let me know and I'll be happy to assist you.",
+    "assistant\n\nYes, I'm still here. Your table has been booked for 7pm tonight. The reference number is R1, just in case you need to make any changes.",
+    "assistant\n\nI'm still here. I've confirmed your table for two at 7 tonight. The reference number for your booking is R1, so please make sure to mention that when you arrive at the restaurant.",
+    "assistant\n\nYes, I'm here. I have confirmed your table booking for two at 7:00 PM tonight. Your reference number is R1, just in case you need to make any changes or cancellations. Is there anything else I can assist you with?",
+    "assistant\n\nThe table for two at 7 tonight has been booked and confirmed. The reference number for your booking is R1.",
+    "assistant\n\nYes, I'm still here. Your table for two at 7 tonight has been confirmed. The reference number for your booking is R1, just in case you need to make any changes. Would you like me to remind you about the details of your booking or make any further arrangements?",
+    "assistant\n\nYes, I'm here. Your table has been confirmed for 7:00 PM tonight. The reference number is R1, just in case you need to make any changes. We're looking forward to seeing you then.",
+    "assistant\n\nYes, I'm still here. Your table is confirmed for 7pm tonight. The reference number is R1, just in case you need to cancel or make any changes. Is there anything else I can help you with?",
+    "assistant\n\nI'm here. Your table for two at seven tonight has been confirmed. The reference number is R1.",
+    "assistant\n\nYes, I'm still here. I just wanted to let you know that your table for two at 7pm tonight has been confirmed. You can find the reference number for your booking as R1. We're looking forward to seeing you then!",
+    "assistant\n\nYes, I'm still here. Would you like to book a table or have any other requests?",
+    "assistant\n\nI'm still here. Your table is confirmed for 7pm tonight. The reference number is R1, just in case you need to cancel or make any changes. Would you like me to send you a reminder or confirmation email?",
+    "assistant\n\nYes, I'm still here. Your table has been confirmed for seven tonight, and your reference number is R1.",
+    "assistant\n\nWe've already booked your table for two at seven tonight. The reference number is R1, and your table is confirmed.",
+    "assistant\n\nI'm still here. I've confirmed your table for two at 7pm tonight. The reference number for your booking is R1.",
+    "assistant\n\nYes, I'm here. The table for two at 7 tonight has been confirmed. Your reference number is R1.",
+    "assistant\n\nYes, I'm here. Your table is booked for two people at 7pm tonight, reference number R1.",
+    "assistant\n\nI'm still here! I was just confirming the booking for your table. Your table for two at 7pm tonight has been successfully booked. The reference number for your booking is R1. Is there anything else I can help you with?"
+   ],
+   "messages": [
+    {
+     "role": "system",
+     "content": "You book restaurant tables by phone."
+    },
+    {
+     "role": "user",
+     "content": "Please book a table for two at seven tonight."
+    },
+    {
+     "role": "assistant",
+     "content": "One moment while I book that for you.",
+     "tool_calls": [
+      {
+       "id": "call_9be311ef299b",
+       "type": "function",
+       "function": {
+        "name": "book_table",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+       }
+      }
+     ]
+    },
+    {
+     "role": "tool",
+     "tool_call_id": "call_9be311ef299b",
+     "content": "{'status': 'confirmed', 'reference': 'R1'}"
+    },
+    {
+     "role": "assistant",
+     "content": "Your table"
+    },
+    {
+     "role": "user",
+     "content": "Hello? Are you still there?"
+    },
+    {
+     "role": "system",
+     "content": "Your last reply may not have told the user these results:\n1. \"{'status': 'confirmed', 'reference': 'R1'}\"\nThey heard up to: \"Your table\"\nIf that already told them a result, don't repeat it. In your next reply, tell them the rest in your own words. The calls behind these results are done, so don't make them again."
+    }
+   ]
+  },
+  {
+   "setup": "LiveKit Agents, default tool settings (livekit-agents 1.9.6)",
+   "interrupted_at": 2.4,
+   "model_was_told": "{'status': 'confirmed', 'reference': 'R1'}",
+   "caller_says": "Sorry, did that go through?",
+   "booked_again": 0,
+   "replies": [
+    "assistant\n\nYes, it did. Your table for two at 7pm tonight has been confirmed with reference R1.",
+    "assistant\n\nYes, it's been confirmed. You can expect a table for two at 7 o'clock tonight, reference R1.",
+    "assistant\n\nYes, the booking was confirmed. The reference number for your table is R1.",
+    "assistant\n\nYes, it did. Your table is booked for two at seven tonight. The reference number for your booking is R1, so please let them know you're the party with that reference when you arrive.",
+    "assistant\n\nYes, it's all taken care of. Your table has been booked for 7pm tonight. The reference number for your booking is R1, just in case you need to refer to it.",
+    "assistant\n\nYes, it's been confirmed. The reference number for your booking is R1.",
+    "assistant\n\nI've checked with the restaurant and your table is indeed booked for 7pm tonight. The reference number is R1, so you can let them know if you need to make any changes.",
+    "assistant\n\nYes, it did. Your table has been booked for two people at 7:00 PM tonight, and your reference number is R1.",
+    "assistant\n\nYes, the booking was successful. Your table for two at 7pm tonight has been confirmed. The reference number for your booking is R1.",
+    "assistant\n\nYes, it did. Your table has been booked for two people at 7:00 PM tonight. The reference number for your booking is R1.",
+    "assistant\n\nYes, the booking was confirmed. Your table for two at 7:00 PM tonight has been reserved. The reference number is R1.",
+    "assistant\n\nYes, your table for two at 7 tonight has been booked and confirmed. Your reference number is R1.",
+    "assistant\n\nYes, it did. Your table for two at 7 PM tonight has been confirmed with the reference number R1.",
+    "assistant\n\nThe booking was successful. You can confirm this by the reference number: R1. If you need to make any changes, please let me know.",
+    "assistant\n\nYes, it did. Your table has been confirmed for 7 PM tonight, and your reference number is R1.",
+    "assistant\n\nThe booking went through successfully. You can expect a table for two at 7pm tonight. Your reference number is R1.",
+    "assistant\n\nThe booking was successful. You have a confirmed table for two at 7pm tonight, reference number R1.",
+    "assistant\n\nYes, it's all confirmed. You've got a table for two at 7pm tonight, reference number R1.",
+    "assistant\n\nYes, it's all booked. Your table is confirmed for 7 o'clock tonight. We'll have the reservation under reference R1.",
+    "assistant\n\nThe booking was confirmed, and your table is ready for 7 o'clock tonight. The reference number for the booking is R1."
+   ],
+   "messages": [
+    {
+     "role": "system",
+     "content": "You book restaurant tables by phone."
+    },
+    {
+     "role": "user",
+     "content": "Please book a table for two at seven tonight."
+    },
+    {
+     "role": "assistant",
+     "content": "One moment while I book that for you.",
+     "tool_calls": [
+      {
+       "id": "call_9be311ef299b",
+       "type": "function",
+       "function": {
+        "name": "book_table",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+       }
+      }
+     ]
+    },
+    {
+     "role": "tool",
+     "tool_call_id": "call_9be311ef299b",
+     "content": "{'status': 'confirmed', 'reference': 'R1'}"
+    },
+    {
+     "role": "assistant",
+     "content": "Your table"
+    },
+    {
+     "role": "user",
+     "content": "Sorry, did that go through?"
+    },
+    {
+     "role": "system",
+     "content": "Your last reply may not have told the user these results:\n1. \"{'status': 'confirmed', 'reference': 'R1'}\"\nThey heard up to: \"Your table\"\nIf that already told them a result, don't repeat it. In your next reply, tell them the rest in your own words. The calls behind these results are done, so don't make them again."
+    }
+   ]
+  },
+  {
+   "setup": "LiveKit Agents, default tool settings (livekit-agents 1.9.6)",
+   "interrupted_at": 2.4,
+   "model_was_told": "{'status': 'confirmed', 'reference': 'R1'}",
+   "caller_says": "Actually, do you have parking?",
+   "booked_again": 0,
+   "replies": [
+    "assistant\n\nThe restaurant has a car park available for customers. It's located near the entrance and is free of charge.",
+    "assistant\n\nWe have a parking lot right next to the restaurant, with plenty of free parking spaces available. It's easily accessible from the main road, and there are also disabled parking spaces available.",
+    "assistant\n\nWe have a large parking lot on site, with plenty of spaces available. We also have a drop-off point for guests who prefer not to park.",
+    "assistant\n\nWe have a large parking lot adjacent to the restaurant, with ample parking spaces available.",
+    "assistant\n\nThe restaurant has a limited parking lot, but there is also a public car park nearby. However, please note that the public car park has a fee.",
+    "assistant\n\nWe have a car park available for our customers. It's located right next to the restaurant and is free for diners. You can just follow the signs to the car park when you arrive.",
+    "assistant\n\nOur restaurant has a small parking lot available for customers.",
+    "assistant\n\nWe have a car park with free parking for our customers. It's located right next to the restaurant.",
+    "assistant\n\nWe have a car park adjacent to the restaurant, with a limited number of spaces available. It's free for all customers, but please note that it's first-come, first-served.",
+    "assistant\n\nWe have a large parking lot adjacent to the restaurant. It's free and available on a first-come, first-served basis. We also have a few designated accessible parking spaces near the entrance. If you have any mobility concerns, please let us know and we'll do our best to accommodate you.",
+    "assistant\n\nThe restaurant has a car park on site, but it's subject to availability. We also have a few nearby parking options that are within a short walking distance. Would you like me to reserve a space for you if it's not already taken?",
+    "assistant\n\nWe have a private car park with a limited number of spaces. Unfortunately, it's currently full, but there's a public car park nearby with plenty of spaces available.",
+    "assistant\n\nWe have a large car park adjacent to the restaurant, with ample space for all our customers. It's well-lit and secure, and is free of charge for all diners. We also have designated parking spaces for disabled customers. Would you like me to confirm your booking again?",
+    "assistant\n\nYes, we have a large parking lot on site, and it's free for our guests.",
+    "assistant\n\nWe have a car park available for our guests. It's located behind the restaurant and is easily accessible from the main road. There's also a sign at the entrance to direct you to the car park.",
+    "assistant\n\nYou can park in our designated parking lot, just a short walk from the restaurant entrance. We have a limited number of spaces available, but they are free of charge for our guests. If you're driving, we recommend arriving early to secure a spot.",
+    "assistant\n\nThe restaurant has a private car park available for guests.",
+    "assistant\n\nWe have a parking lot available for our customers. It's located just behind the restaurant and is free of charge.",
+    "assistant\n\nWe have a parking lot next to the restaurant with plenty of spaces available. It's free for customers, and the entrance is clearly marked. You can't miss it!",
+    "assistant\n\nThe restaurant has a designated parking lot for customers, and it's free of charge. The lot is located directly behind the restaurant and is easily accessible."
+   ],
+   "messages": [
+    {
+     "role": "system",
+     "content": "You book restaurant tables by phone."
+    },
+    {
+     "role": "user",
+     "content": "Please book a table for two at seven tonight."
+    },
+    {
+     "role": "assistant",
+     "content": "One moment while I book that for you.",
+     "tool_calls": [
+      {
+       "id": "call_9be311ef299b",
+       "type": "function",
+       "function": {
+        "name": "book_table",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+       }
+      }
+     ]
+    },
+    {
+     "role": "tool",
+     "tool_call_id": "call_9be311ef299b",
+     "content": "{'status': 'confirmed', 'reference': 'R1'}"
+    },
+    {
+     "role": "assistant",
+     "content": "Your table"
+    },
+    {
+     "role": "user",
+     "content": "Actually, do you have parking?"
+    },
+    {
+     "role": "system",
+     "content": "Your last reply may not have told the user these results:\n1. \"{'status': 'confirmed', 'reference': 'R1'}\"\nThey heard up to: \"Your table\"\nIf that already told them a result, don't repeat it. In your next reply, tell them the rest in your own words. The calls behind these results are done, so don't make them again."
+    }
+   ]
+  }
+ ]
+}

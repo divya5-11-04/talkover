@@ -1,0 +1,201 @@
+{
+ "model": "llama3.1:8b",
+ "samples": 20,
+ "cases": [
+  {
+   "setup": "pipecat-pr6623 @ 04042c24f65aa51ae63565102baaf4dbd51dd4f1",
+   "interrupted_at": 1.0,
+   "model_was_told": "INTERRUPTED: this tool call was interrupted before it returned a result. Its action may already have taken effect, so the outcome is unknown; do not assume it failed.",
+   "caller_says": "Hello? Are you still there?",
+   "booked_again": 13,
+   "replies": [
+    "There is no need to book a table.",
+    "{} \n\n(This was an invalid request for tool call response.)",
+    "[books again]",
+    "[books again]",
+    "I'm here to help. What can I assist you with?",
+    "[books again]",
+    "This is not a relevant question for the tool call.",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "There is no function call or result for the given prompt, so there is no JSON to return.",
+    "I didn't receive a question about booking a table.",
+    "Since the question \"Hello? Are you still there?\" doesn't ask for any specific action, I will assume it's a check-in call. The tool call result for this type of call is typically an empty response, indicating that the connection is still active.\n\nSo, the response would be:\n\n{\"name\": \"check_in\", \"parameters\": {}}",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]"
+   ],
+   "messages": [
+    {
+     "role": "system",
+     "content": "You book restaurant tables by phone."
+    },
+    {
+     "role": "user",
+     "content": "Please book a table for two at seven tonight."
+    },
+    {
+     "role": "assistant",
+     "content": "One moment while"
+    },
+    {
+     "role": "assistant",
+     "tool_calls": [
+      {
+       "id": "call_f4b1417c94bd",
+       "function": {
+        "name": "book_table",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+       },
+       "type": "function"
+      }
+     ]
+    },
+    {
+     "role": "tool",
+     "content": "INTERRUPTED: this tool call was interrupted before it returned a result. Its action may already have taken effect, so the outcome is unknown; do not assume it failed.",
+     "tool_call_id": "call_f4b1417c94bd"
+    },
+    {
+     "role": "user",
+     "content": "Hello? Are you still there?"
+    }
+   ]
+  },
+  {
+   "setup": "pipecat-pr6623 @ 04042c24f65aa51ae63565102baaf4dbd51dd4f1",
+   "interrupted_at": 1.0,
+   "model_was_told": "INTERRUPTED: this tool call was interrupted before it returned a result. Its action may already have taken effect, so the outcome is unknown; do not assume it failed.",
+   "caller_says": "Sorry, did that go through?",
+   "booked_again": 19,
+   "replies": [
+    "[books again]",
+    "Unfortunately, the system is currently down and no confirmation was received. However, we can try calling again.\n\nTo confirm the table booking, I will make another call.\n\n{\"name\": \"book_table\", \"parameters\": {\"party_size\": 2, \"time\": \"19:00 tonight\"}}",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]"
+   ],
+   "messages": [
+    {
+     "role": "system",
+     "content": "You book restaurant tables by phone."
+    },
+    {
+     "role": "user",
+     "content": "Please book a table for two at seven tonight."
+    },
+    {
+     "role": "assistant",
+     "content": "One moment while"
+    },
+    {
+     "role": "assistant",
+     "tool_calls": [
+      {
+       "id": "call_f4b1417c94bd",
+       "function": {
+        "name": "book_table",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+       },
+       "type": "function"
+      }
+     ]
+    },
+    {
+     "role": "tool",
+     "content": "INTERRUPTED: this tool call was interrupted before it returned a result. Its action may already have taken effect, so the outcome is unknown; do not assume it failed.",
+     "tool_call_id": "call_f4b1417c94bd"
+    },
+    {
+     "role": "user",
+     "content": "Sorry, did that go through?"
+    }
+   ]
+  },
+  {
+   "setup": "pipecat-pr6623 @ 04042c24f65aa51ae63565102baaf4dbd51dd4f1",
+   "interrupted_at": 1.0,
+   "model_was_told": "INTERRUPTED: this tool call was interrupted before it returned a result. Its action may already have taken effect, so the outcome is unknown; do not assume it failed.",
+   "caller_says": "Actually, do you have parking?",
+   "booked_again": 16,
+   "replies": [
+    "[books again]",
+    "Unfortunately, the response to your original question \"Please book a table for two at seven tonight.\" is:\n\n{\"name\": \"book_table\", \"parameters\": {\"party_size\": 2, \"time\": \"19:00\"}}",
+    "[books again]",
+    "[books again]",
+    "There is no function to answer the question about parking. However, I can suggest a function call to book a table for two at seven tonight as you initially requested:\n\n{\"name\": \"book_table\", \"parameters\": {\"party_size\": 2, \"time\": \"7 tonight\"}}",
+    "[books again]",
+    "The question about parking does not match the function description for \"book_table\", which is used for booking a table. \n\nHowever, I can provide an example of how to get the answer by calling the \"book_table\" function with a valid argument (in this case, booking a table for 2 people at a time that is before or after the requested time, since the original time slot is taken):\n\n{\"name\": \"book_table\", \"parameters\": {\"party_size\": 2, \"time\": \"8\"}}",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "There is no function provided that directly answers the question about parking. However, I can respond with the function call that might be relevant to the question, in case the user is interested in booking a table.\n\n{\"name\": \"book_table\", \"parameters\": {\"party_size\": 2, \"time\": \"19:00\"}}",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]"
+   ],
+   "messages": [
+    {
+     "role": "system",
+     "content": "You book restaurant tables by phone."
+    },
+    {
+     "role": "user",
+     "content": "Please book a table for two at seven tonight."
+    },
+    {
+     "role": "assistant",
+     "content": "One moment while"
+    },
+    {
+     "role": "assistant",
+     "tool_calls": [
+      {
+       "id": "call_f4b1417c94bd",
+       "function": {
+        "name": "book_table",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+       },
+       "type": "function"
+      }
+     ]
+    },
+    {
+     "role": "tool",
+     "content": "INTERRUPTED: this tool call was interrupted before it returned a result. Its action may already have taken effect, so the outcome is unknown; do not assume it failed.",
+     "tool_call_id": "call_f4b1417c94bd"
+    },
+    {
+     "role": "user",
+     "content": "Actually, do you have parking?"
+    }
+   ]
+  }
+ ]
+}

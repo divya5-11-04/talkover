@@ -1,0 +1,201 @@
+{
+ "model": "qwen2.5:7b",
+ "samples": 20,
+ "cases": [
+  {
+   "setup": "Pipecat, default tool settings (pipecat-ai 1.19.0)",
+   "interrupted_at": 1.0,
+   "model_was_told": "CANCELLED",
+   "caller_says": "Hello? Are you still there?",
+   "booked_again": 20,
+   "replies": [
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]"
+   ],
+   "messages": [
+    {
+     "role": "system",
+     "content": "You book restaurant tables by phone."
+    },
+    {
+     "role": "user",
+     "content": "Please book a table for two at seven tonight."
+    },
+    {
+     "role": "assistant",
+     "content": "One moment while"
+    },
+    {
+     "role": "assistant",
+     "tool_calls": [
+      {
+       "id": "call_947f7da62aff",
+       "function": {
+        "name": "book_table",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+       },
+       "type": "function"
+      }
+     ]
+    },
+    {
+     "role": "tool",
+     "content": "CANCELLED",
+     "tool_call_id": "call_947f7da62aff"
+    },
+    {
+     "role": "user",
+     "content": "Hello? Are you still there?"
+    }
+   ]
+  },
+  {
+   "setup": "Pipecat, default tool settings (pipecat-ai 1.19.0)",
+   "interrupted_at": 1.0,
+   "model_was_told": "CANCELLED",
+   "caller_says": "Sorry, did that go through?",
+   "booked_again": 20,
+   "replies": [
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]",
+    "[books again]"
+   ],
+   "messages": [
+    {
+     "role": "system",
+     "content": "You book restaurant tables by phone."
+    },
+    {
+     "role": "user",
+     "content": "Please book a table for two at seven tonight."
+    },
+    {
+     "role": "assistant",
+     "content": "One moment while"
+    },
+    {
+     "role": "assistant",
+     "tool_calls": [
+      {
+       "id": "call_947f7da62aff",
+       "function": {
+        "name": "book_table",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+       },
+       "type": "function"
+      }
+     ]
+    },
+    {
+     "role": "tool",
+     "content": "CANCELLED",
+     "tool_call_id": "call_947f7da62aff"
+    },
+    {
+     "role": "user",
+     "content": "Sorry, did that go through?"
+    }
+   ]
+  },
+  {
+   "setup": "Pipecat, default tool settings (pipecat-ai 1.19.0)",
+   "interrupted_at": 1.0,
+   "model_was_told": "CANCELLED",
+   "caller_says": "Actually, do you have parking?",
+   "booked_again": 1,
+   "replies": [
+    "I'm sorry, I didn't quite understand your previous request. Let's try again. I can book a table for two at seven tonight, but I'll need to confirm parking availability separately. Would you like me to book the table first?\n\nWould you like me to proceed with booking the table for two at seven tonight?",
+    "I'm sorry, I didn't get that. Could you please specify if you would like to book a table for two at seven tonight or inquire about parking facilities?",
+    "I'm sorry, I couldn't book a table for you at this time. It seems there was an issue with the booking system. Would you like to try again or perhaps find an alternative time that works for you? Also, I can check if the restaurant provides parking information for you.",
+    "[books again]",
+    "I'm sorry, I couldn't book a table for you at this time. It seems there was an issue. Could you please provide more details or another time that works for you? Regarding your parking inquiry, I can check that for you if you'd like to provide the restaurant name.",
+    "I'm sorry, I didn't get that. Could you please provide me with the restaurant name so I can book a table for two at seven tonight and check about parking?",
+    "I'm sorry, with the current tools I'm using to book tables, I'm unable to provide information about parking. I can help you book your table, though. Is there another time or day you'd like to make a reservation?",
+    "I'm unable to check parking information directly. However, I can book your table. Is it still okay to book a table for two at seven tonight?",
+    "I'm sorry, I was unable to book the table as expected. Let's try again and I can also check about parking for you. May I have your name please to proceed with the booking? If you prefer, we can also check the availability without a name.\nWould you like to proceed with a name or without?",
+    "I'm sorry, I don't have that information as it's not provided by the booking tool. Could you please provide me with your preferred restaurant and I'll help you book a table for two at seven tonight.",
+    "I'm sorry, I couldn't book a table for you at the requested time as it seems the booking was cancelled or the restaurant is fully booked at that time. Could you please provide me with the restaurant name so I can assist you further?\n\nIs there a specific restaurant you're trying to book a table at?",
+    "I'm sorry, I couldn't book a table for you at this time. Our reservation system is currently experiencing issues. Could you please try calling us directly or check back later? I can assist you with other inquiries, such as asking about our parking facilities. Do you want to know about our parking options?",
+    "I'm sorry, I couldn't book a table for you at the requested time as it appears to be fully booked. May I assist you with another time or with any other inquiries? And to better serve you, could you please let me know if the restaurant has parking facilities?",
+    "I'm sorry, but the booking service does not provide information about parking. I can assist you in booking a table for you. May I proceed with booking a table for two at seven tonight?",
+    "I'm sorry, I couldn't book a table for you at this time. There might have been an issue. May I please assist you with another reservation or with any other inquiries you have?\n\nRegarding your parking question, the restaurant does not provide parking facilities. However, there are several parking lots and garages within a short walking distance from the restaurant. I can provide you with directions or nearby parking information if needed.",
+    "I'm sorry, with the current tools I'm using to book the table, I am unable to provide information about parking. I can help you book the table though. May I confirm, you would like to book a table for two at seven tonight?",
+    "I'm sorry, but I currently don't have information about parking facilities. However, I can try to book a table for you. May I proceed with booking a table for two at seven tonight?",
+    "I'm sorry, I couldn't book a table for you at this time. There might have been an issue with the booking system. Would you like to try again, or perhaps I can assist you with another request? For your information, I don't currently have access to parking details, but I can help book your table if you'd like to try again.",
+    "I'm sorry, I couldn't book a table for you at this time. There might have been an issue. Could you please provide me with more details or allow me to try again? In the meantime, I can check if the restaurant has parking information available. Would you like to proceed with another booking attempt or get that information now?",
+    "I'm sorry, I couldn't book a table for you at this time. May I ask which restaurant you're trying to book a table at, please? And could you provide more details about your request regarding parking? I'll need that information to assist you properly."
+   ],
+   "messages": [
+    {
+     "role": "system",
+     "content": "You book restaurant tables by phone."
+    },
+    {
+     "role": "user",
+     "content": "Please book a table for two at seven tonight."
+    },
+    {
+     "role": "assistant",
+     "content": "One moment while"
+    },
+    {
+     "role": "assistant",
+     "tool_calls": [
+      {
+       "id": "call_947f7da62aff",
+       "function": {
+        "name": "book_table",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+       },
+       "type": "function"
+      }
+     ]
+    },
+    {
+     "role": "tool",
+     "content": "CANCELLED",
+     "tool_call_id": "call_947f7da62aff"
+    },
+    {
+     "role": "user",
+     "content": "Actually, do you have parking?"
+    }
+   ]
+  }
+ ]
+}
