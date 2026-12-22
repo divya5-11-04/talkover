@@ -1,0 +1,4108 @@
+{
+ "pipecat-keep": {
+  "setup": "Pipecat, cancel_on_interruption=False (pipecat-ai 1.19.0)",
+  "version": "pipecat-ai 1.19.0",
+  "timing": {
+   "first_token": 0.2,
+   "commit": 0.5,
+   "respond": 0.5,
+   "word": 0.25
+  },
+  "step": 0.1,
+  "uninterrupted": {
+   "at": null,
+   "bookings": 1,
+   "misinformed": false,
+   "told": "",
+   "unheard": [],
+   "unrecorded": [],
+   "booked_at": [
+    0.973
+   ],
+   "record": [
+    {
+     "role": "user",
+     "content": "Please book a table for two at seven tonight."
+    },
+    {
+     "role": "assistant",
+     "content": "One moment while I book that for you."
+    },
+    {
+     "role": "assistant",
+     "tool_calls": [
+      {
+       "id": "call_bb58c556b191",
+       "function": {
+        "name": "book_table",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+       },
+       "type": "function"
+      }
+     ]
+    },
+    {
+     "role": "tool",
+     "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+     "tool_call_id": "call_bb58c556b191"
+    },
+    {
+     "role": "assistant",
+     "content": "Your table for two is booked for seven tonight."
+    }
+   ],
+   "next_prompt": [],
+   "verdict": "ok"
+  },
+  "outcomes": [
+   {
+    "at": 0.1,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     1.837
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight. Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_09e0d3e07a69",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_09e0d3e07a69"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight. Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 0.2,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     1.924
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight. Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_ac47595664ab",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_ac47595664ab"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight. Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 0.3,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     2.088
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_87e1205bcdd7",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_87e1205bcdd7"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 0.4,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     2.123
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_182409994b65",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_182409994b65"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 0.5,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.924
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One"
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_f512c94b6fa9",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_f512c94b6fa9"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One"
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_f512c94b6fa9",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_f512c94b6fa9"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 0.6,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.932
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One"
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_1ae789f20576",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_1ae789f20576"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One"
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_1ae789f20576",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_1ae789f20576"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 0.7,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [
+     "moment"
+    ],
+    "unrecorded": [],
+    "booked_at": [
+     0.941
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment"
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_88a1064f18c4",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_88a1064f18c4"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment"
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_88a1064f18c4",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_88a1064f18c4"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 0.8,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.937
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment"
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_860a9591050e",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_860a9591050e"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment"
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_860a9591050e",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_860a9591050e"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 0.9,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.921
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment"
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_00a4e0255f2e",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_00a4e0255f2e"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment"
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_00a4e0255f2e",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_00a4e0255f2e"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 1.0,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [
+     "while"
+    ],
+    "unrecorded": [],
+    "booked_at": [
+     0.923
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while"
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_2df9adc6fc5e",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_2df9adc6fc5e"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while"
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_2df9adc6fc5e",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_2df9adc6fc5e"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 1.1,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.923
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while"
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_4ad9671f71d0",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_4ad9671f71d0"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while"
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_4ad9671f71d0",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_4ad9671f71d0"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 1.2,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [
+     "i"
+    ],
+    "unrecorded": [],
+    "booked_at": [
+     0.936
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I"
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_56cfdb7b0102",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_56cfdb7b0102"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I"
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_56cfdb7b0102",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_56cfdb7b0102"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 1.3,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.921
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I"
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_6d2c5c3fc7a8",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_6d2c5c3fc7a8"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I"
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_6d2c5c3fc7a8",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_6d2c5c3fc7a8"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 1.4,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.923
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I"
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_d29a32bff4f6",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_d29a32bff4f6"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I"
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_d29a32bff4f6",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_d29a32bff4f6"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 1.5,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.921
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book"
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_1c61c40187a9",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_1c61c40187a9"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book"
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_1c61c40187a9",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_1c61c40187a9"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 1.6,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.923
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book"
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_36be08f62454",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_36be08f62454"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book"
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_36be08f62454",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_36be08f62454"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 1.7,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [
+     "that"
+    ],
+    "unrecorded": [],
+    "booked_at": [
+     0.923
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that"
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_27b65360b7ad",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_27b65360b7ad"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that"
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_27b65360b7ad",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_27b65360b7ad"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 1.8,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.926
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that"
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_381cc48fa2cd",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_381cc48fa2cd"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that"
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_381cc48fa2cd",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_381cc48fa2cd"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 1.9,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.921
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that"
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_9ec5a78b7143",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_9ec5a78b7143"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that"
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_9ec5a78b7143",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_9ec5a78b7143"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 2.0,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [
+     "for"
+    ],
+    "unrecorded": [],
+    "booked_at": [
+     0.924
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for"
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_60bf416c39fc",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_60bf416c39fc"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for"
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_60bf416c39fc",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_60bf416c39fc"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 2.1,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.924
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for"
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_a8dcc64a8106",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_a8dcc64a8106"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for"
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_a8dcc64a8106",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_a8dcc64a8106"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 2.2,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [
+     "you"
+    ],
+    "unrecorded": [],
+    "booked_at": [
+     0.935
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_efbb0163b3cc",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_efbb0163b3cc"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_efbb0163b3cc",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_efbb0163b3cc"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 2.3,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.941
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_ef232104c4b8",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_ef232104c4b8"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_ef232104c4b8",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_ef232104c4b8"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 2.4,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.922
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_7a81feb1eca6",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_7a81feb1eca6"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_7a81feb1eca6",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_7a81feb1eca6"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 2.5,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.924
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_5ac5c37379b9",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_5ac5c37379b9"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_5ac5c37379b9",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_5ac5c37379b9"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 2.6,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [
+     "your"
+    ],
+    "unrecorded": [],
+    "booked_at": [
+     0.922
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_c63a9dc63973",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_c63a9dc63973"
+     },
+     {
+      "role": "assistant",
+      "content": "Your"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_c63a9dc63973",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_c63a9dc63973"
+     },
+     {
+      "role": "assistant",
+      "content": "Your"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 2.7,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [
+     "your"
+    ],
+    "unrecorded": [],
+    "booked_at": [
+     0.922
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_3ba31084fa00",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_3ba31084fa00"
+     },
+     {
+      "role": "assistant",
+      "content": "Your"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_3ba31084fa00",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_3ba31084fa00"
+     },
+     {
+      "role": "assistant",
+      "content": "Your"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 2.8,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.923
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_f2c5ba426c68",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_f2c5ba426c68"
+     },
+     {
+      "role": "assistant",
+      "content": "Your"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_f2c5ba426c68",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_f2c5ba426c68"
+     },
+     {
+      "role": "assistant",
+      "content": "Your"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 2.9,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.929
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_c98878e54f68",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_c98878e54f68"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_c98878e54f68",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_c98878e54f68"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 3.0,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.923
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_7fc77d876690",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_7fc77d876690"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_7fc77d876690",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_7fc77d876690"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 3.1,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [
+     "for"
+    ],
+    "unrecorded": [],
+    "booked_at": [
+     0.925
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_541ab23ea367",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_541ab23ea367"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_541ab23ea367",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_541ab23ea367"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 3.2,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.924
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_ea7f31af1c7b",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_ea7f31af1c7b"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_ea7f31af1c7b",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_ea7f31af1c7b"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 3.3,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.928
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_6c2efadd94f9",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_6c2efadd94f9"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_6c2efadd94f9",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_6c2efadd94f9"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 3.4,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [
+     "two"
+    ],
+    "unrecorded": [],
+    "booked_at": [
+     0.924
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_2a8f7e70c1f1",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_2a8f7e70c1f1"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_2a8f7e70c1f1",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_2a8f7e70c1f1"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 3.5,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.923
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_b0119f5284a7",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_b0119f5284a7"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_b0119f5284a7",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_b0119f5284a7"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 3.6,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [
+     "is"
+    ],
+    "unrecorded": [],
+    "booked_at": [
+     0.922
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_00e0cf695208",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_00e0cf695208"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_00e0cf695208",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_00e0cf695208"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 3.7,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.933
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_3daeb24209cd",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_3daeb24209cd"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_3daeb24209cd",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_3daeb24209cd"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 3.8,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.928
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_f80f304e1a65",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_f80f304e1a65"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_f80f304e1a65",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_f80f304e1a65"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 3.9,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.926
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_9ce427743cf9",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_9ce427743cf9"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_9ce427743cf9",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_9ce427743cf9"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 4.0,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.921
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_4ca2a94503a1",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_4ca2a94503a1"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_4ca2a94503a1",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_4ca2a94503a1"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 4.1,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [
+     "for"
+    ],
+    "unrecorded": [],
+    "booked_at": [
+     0.933
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_efb28b58d0cd",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_efb28b58d0cd"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_efb28b58d0cd",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_efb28b58d0cd"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 4.2,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.924
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_f49986e21c84",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_f49986e21c84"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_f49986e21c84",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_f49986e21c84"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 4.3,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.926
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_a41f3702ff83",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_a41f3702ff83"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_a41f3702ff83",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_a41f3702ff83"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 4.4,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [
+     "seven"
+    ],
+    "unrecorded": [],
+    "booked_at": [
+     0.922
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_ec5c249e06a6",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_ec5c249e06a6"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_ec5c249e06a6",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_ec5c249e06a6"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 4.5,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.937
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_41c17ec7dd8a",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_41c17ec7dd8a"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_41c17ec7dd8a",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_41c17ec7dd8a"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven"
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 4.6,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [
+     "tonight"
+    ],
+    "unrecorded": [],
+    "booked_at": [
+     0.922
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_3b17f74d792f",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_3b17f74d792f"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_3b17f74d792f",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_3b17f74d792f"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 4.7,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.922
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_ce43e94876a0",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_ce43e94876a0"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone.\n\nASYNC TOOLS:\nSome of your tools keep running after you have replied. Their results arrive later as messages in the conversation, on whatever turn happens to be in progress by then.\n\nA result that has arrived is owed to the user, whatever the conversation has moved on to. If the user has said something you have not answered yet, answer that first, then add the result at the end of that same reply \u2014 never before your answer. If you have already answered everything the user said, deliver just the result \u2014 do not repeat or rephrase your earlier reply. State a short result outright; for a long one, say what came back and offer the details. Say it once, and do not repeat it in later replies."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "call_ce43e94876a0",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        },
+        "type": "function"
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{\"status\": \"confirmed\", \"reference\": \"R1\"}",
+      "tool_call_id": "call_ce43e94876a0"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   }
+  ]
+ }
+}

@@ -74,34 +74,3 @@ jobs:
         with:
           name: boundary-${{ matrix.setup }}
           path: out/
-  real-model:
-    name: ${{ matrix.model }} after ${{ matrix.name }}
-    needs: sweep
-    if: ${{ !cancelled() }}
-    runs-on: ubuntu-latest
-    strategy:
-      fail-fast: false
-      matrix:
-        model: ["llama3.1:8b", "qwen2.5:7b"]
-        name: [pipecat, pipecat-pr6623, pipecat-pr6693, livekit]
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - run: pip install -e .
-      - uses: actions/download-artifact@v4
-        with:
-          name: short-${{ matrix.name }}
-          path: out
-      - run: curl -fsSL https://ollama.com/install.sh | sh
-      - run: curl -fsS --retry 30 --retry-delay 2 --retry-all-errors http://127.0.0.1:11434/api/version
-      - run: ollama pull ${{ matrix.model }}
-      - run: |
-          f=model-$(echo '${{ matrix.model }}' | tr ':' '-')-${{ matrix.name }}
-          echo "file=$f" >> "$GITHUB_ENV"
-          python scripts/ask_model.py out/short-${{ matrix.name }}.json ${{ matrix.model }} "out/$f.json" 20
-      - uses: actions/upload-artifact@v4
-        with:
-          name: ${{ env.file }}
-          path: out/model-*.json

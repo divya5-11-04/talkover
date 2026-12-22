@@ -1,0 +1,37 @@
+name: Real models
+# Shows real models what each framework told them in results/, and counts repeat bookings.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ask:
+    name: ${{ matrix.model }} after ${{ matrix.name }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        model: ["llama3.1:8b", "qwen2.5:7b"]
+        name: [pipecat, pipecat-pr6623, pipecat-pr6693, livekit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e .
+      - run: curl -fsSL https://ollama.com/install.sh | sh
+      - run: |
+          up() { curl -fsS http://127.0.0.1:11434/api/version; }
+          up || (nohup ollama serve > ollama.log 2>&1 &)
+          for i in $(seq 60); do up && exit 0; sleep 1; done
+          cat ollama.log; exit 1
+      - run: ollama pull ${{ matrix.model }}
+      - run: |
+          f=$(echo '${{ matrix.model }}' | tr ':' '-')-${{ matrix.name }}
+          echo "file=$f" >> "$GITHUB_ENV"
+          mkdir -p out
+          python scripts/ask_model.py results/short-${{ matrix.name }}.json ${{ matrix.model }} "out/$f.json" 20
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.file }}
+          path: out/

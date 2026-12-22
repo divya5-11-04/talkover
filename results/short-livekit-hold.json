@@ -1,0 +1,2810 @@
+{
+ "livekit-hold": {
+  "setup": "LiveKit Agents, disallow_interruptions() (livekit-agents 1.9.6)",
+  "version": "livekit-agents 1.9.6",
+  "timing": {
+   "first_token": 0.2,
+   "commit": 0.5,
+   "respond": 0.5,
+   "word": 0.25
+  },
+  "step": 0.1,
+  "uninterrupted": {
+   "at": null,
+   "bookings": 1,
+   "misinformed": false,
+   "told": "",
+   "unheard": [],
+   "unrecorded": [],
+   "booked_at": [
+    0.732
+   ],
+   "record": [
+    {
+     "role": "user",
+     "content": "Please book a table for two at seven tonight."
+    },
+    {
+     "role": "assistant",
+     "content": "One moment while I book that for you."
+    },
+    {
+     "role": "assistant",
+     "tool_calls": [
+      {
+       "id": "item_c18a7a08c48d/fnc_0",
+       "type": "function_call",
+       "call_id": "call_fd20d5014a3b",
+       "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+       "name": "book_table",
+       "extra": {}
+      }
+     ]
+    },
+    {
+     "role": "tool",
+     "content": "{'status': 'confirmed', 'reference': 'R1'}",
+     "tool_call_id": "call_fd20d5014a3b"
+    },
+    {
+     "role": "assistant",
+     "content": "Your table for two is booked for seven tonight."
+    }
+   ],
+   "next_prompt": [],
+   "verdict": "ok"
+  },
+  "outcomes": [
+   {
+    "at": 0.1,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     1.615
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight. Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_28179aad65c4/fnc_0",
+        "type": "function_call",
+        "call_id": "call_4b246509338c",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_4b246509338c"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight. Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 0.2,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.751
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_43c079fc16ad/fnc_0",
+        "type": "function_call",
+        "call_id": "call_82faa4e67dcd",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_82faa4e67dcd"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you.",
+      "tool_calls": [
+       {
+        "id": "call_82faa4e67dcd",
+        "type": "function",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        }
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "tool_call_id": "call_82faa4e67dcd",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 0.3,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.751
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_aad550356a07/fnc_0",
+        "type": "function_call",
+        "call_id": "call_fa83507c36a2",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_fa83507c36a2"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you.",
+      "tool_calls": [
+       {
+        "id": "call_fa83507c36a2",
+        "type": "function",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        }
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "tool_call_id": "call_fa83507c36a2",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 0.4,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.751
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_7cde7bf81bfd/fnc_0",
+        "type": "function_call",
+        "call_id": "call_6cf51dcd59c0",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_6cf51dcd59c0"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you.",
+      "tool_calls": [
+       {
+        "id": "call_6cf51dcd59c0",
+        "type": "function",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        }
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "tool_call_id": "call_6cf51dcd59c0",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 0.5,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.751
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_92aa0bbd8d20/fnc_0",
+        "type": "function_call",
+        "call_id": "call_b2802419f4ca",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_b2802419f4ca"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you.",
+      "tool_calls": [
+       {
+        "id": "call_b2802419f4ca",
+        "type": "function",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        }
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "tool_call_id": "call_b2802419f4ca",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 0.6,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.751
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_406b28b05068/fnc_0",
+        "type": "function_call",
+        "call_id": "call_ba6ab428633b",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_ba6ab428633b"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you.",
+      "tool_calls": [
+       {
+        "id": "call_ba6ab428633b",
+        "type": "function",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        }
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "tool_call_id": "call_ba6ab428633b",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 0.7,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.751
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_5693a253ff71/fnc_0",
+        "type": "function_call",
+        "call_id": "call_955c371161e5",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_955c371161e5"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you.",
+      "tool_calls": [
+       {
+        "id": "call_955c371161e5",
+        "type": "function",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        }
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "tool_call_id": "call_955c371161e5",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 0.8,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.751
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_4236186e712b/fnc_0",
+        "type": "function_call",
+        "call_id": "call_8ef65dd58bcc",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_8ef65dd58bcc"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you.",
+      "tool_calls": [
+       {
+        "id": "call_8ef65dd58bcc",
+        "type": "function",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        }
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "tool_call_id": "call_8ef65dd58bcc",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 0.9,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.755
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_5422c58b0297/fnc_0",
+        "type": "function_call",
+        "call_id": "call_ebd289dd1c1e",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_ebd289dd1c1e"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you.",
+      "tool_calls": [
+       {
+        "id": "call_ebd289dd1c1e",
+        "type": "function",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        }
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "tool_call_id": "call_ebd289dd1c1e",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 1.0,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.755
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_df8f7ef73963/fnc_0",
+        "type": "function_call",
+        "call_id": "call_d47daac0291a",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_d47daac0291a"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you.",
+      "tool_calls": [
+       {
+        "id": "call_d47daac0291a",
+        "type": "function",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        }
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "tool_call_id": "call_d47daac0291a",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 1.1,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.755
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_530190f72df7/fnc_0",
+        "type": "function_call",
+        "call_id": "call_50548d8f712b",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_50548d8f712b"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you.",
+      "tool_calls": [
+       {
+        "id": "call_50548d8f712b",
+        "type": "function",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        }
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "tool_call_id": "call_50548d8f712b",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 1.2,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.755
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_2d81e85f8edb/fnc_0",
+        "type": "function_call",
+        "call_id": "call_7165082a3be4",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_7165082a3be4"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you.",
+      "tool_calls": [
+       {
+        "id": "call_7165082a3be4",
+        "type": "function",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        }
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "tool_call_id": "call_7165082a3be4",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 1.3,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.755
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_e3f4f1a0b590/fnc_0",
+        "type": "function_call",
+        "call_id": "call_5123a03e5986",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_5123a03e5986"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you.",
+      "tool_calls": [
+       {
+        "id": "call_5123a03e5986",
+        "type": "function",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        }
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "tool_call_id": "call_5123a03e5986",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 1.4,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.755
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_c26785f86d71/fnc_0",
+        "type": "function_call",
+        "call_id": "call_a562c187d9ed",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_a562c187d9ed"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you.",
+      "tool_calls": [
+       {
+        "id": "call_a562c187d9ed",
+        "type": "function",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        }
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "tool_call_id": "call_a562c187d9ed",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 1.5,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.755
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_45ac156c339c/fnc_0",
+        "type": "function_call",
+        "call_id": "call_901103b29a6e",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_901103b29a6e"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [],
+    "verdict": "ok"
+   },
+   {
+    "at": 1.6,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.713
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_fe802f1fc164/fnc_0",
+        "type": "function_call",
+        "call_id": "call_4eb8d074dd69",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_4eb8d074dd69"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [],
+    "verdict": "ok"
+   },
+   {
+    "at": 1.7,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.75
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_fa9349b76144/fnc_0",
+        "type": "function_call",
+        "call_id": "call_32152cf07253",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_32152cf07253"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [],
+    "verdict": "ok"
+   },
+   {
+    "at": 1.8,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.75
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_2aede103d8e4/fnc_0",
+        "type": "function_call",
+        "call_id": "call_f9524bd92242",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_f9524bd92242"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [],
+    "verdict": "ok"
+   },
+   {
+    "at": 1.9,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.75
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_d3227440214f/fnc_0",
+        "type": "function_call",
+        "call_id": "call_df5a2ce921b0",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_df5a2ce921b0"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [],
+    "verdict": "ok"
+   },
+   {
+    "at": 2.0,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.75
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_f63583ef2fa4/fnc_0",
+        "type": "function_call",
+        "call_id": "call_56b73c22f15d",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_56b73c22f15d"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [],
+    "verdict": "ok"
+   },
+   {
+    "at": 2.1,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.75
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_9cc877ea78d8/fnc_0",
+        "type": "function_call",
+        "call_id": "call_1207a8476786",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_1207a8476786"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [],
+    "verdict": "ok"
+   },
+   {
+    "at": 2.2,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.751
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_109ba32fc264/fnc_0",
+        "type": "function_call",
+        "call_id": "call_5bcfb50a7066",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_5bcfb50a7066"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [],
+    "verdict": "ok"
+   },
+   {
+    "at": 2.3,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.75
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_b045db8e1fff/fnc_0",
+        "type": "function_call",
+        "call_id": "call_1c3d8c8fa535",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_1c3d8c8fa535"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [],
+    "verdict": "ok"
+   },
+   {
+    "at": 2.4,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.714
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_85a6a741f09b/fnc_0",
+        "type": "function_call",
+        "call_id": "call_5d684dbbeebd",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_5d684dbbeebd"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [],
+    "verdict": "ok"
+   },
+   {
+    "at": 2.5,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.753
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_80408adccc04/fnc_0",
+        "type": "function_call",
+        "call_id": "call_e1acb38df063",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_e1acb38df063"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [],
+    "verdict": "ok"
+   },
+   {
+    "at": 2.6,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.753
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_74e43b7286c0/fnc_0",
+        "type": "function_call",
+        "call_id": "call_a2f51a2820c2",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_a2f51a2820c2"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [],
+    "verdict": "ok"
+   },
+   {
+    "at": 2.7,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.753
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_e084b95f2025/fnc_0",
+        "type": "function_call",
+        "call_id": "call_ef3326314ea4",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_ef3326314ea4"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [],
+    "verdict": "ok"
+   },
+   {
+    "at": 2.8,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.753
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_9b9e070eb8d3/fnc_0",
+        "type": "function_call",
+        "call_id": "call_158fe83d0e3b",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_158fe83d0e3b"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [],
+    "verdict": "ok"
+   },
+   {
+    "at": 2.9,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.753
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_fe766d794577/fnc_0",
+        "type": "function_call",
+        "call_id": "call_fc8e382fe950",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_fc8e382fe950"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [],
+    "verdict": "ok"
+   },
+   {
+    "at": 3.0,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.753
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_117b7edf855b/fnc_0",
+        "type": "function_call",
+        "call_id": "call_5ad68bd5a8b5",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_5ad68bd5a8b5"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [],
+    "verdict": "ok"
+   },
+   {
+    "at": 3.1,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.753
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_32569780caa0/fnc_0",
+        "type": "function_call",
+        "call_id": "call_db98429c0743",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_db98429c0743"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [],
+    "verdict": "ok"
+   },
+   {
+    "at": 3.2,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.713
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_3c3fb045092c/fnc_0",
+        "type": "function_call",
+        "call_id": "call_ae65b537390f",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_ae65b537390f"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [],
+    "verdict": "ok"
+   },
+   {
+    "at": 3.3,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.753
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_1966613bb8cd/fnc_0",
+        "type": "function_call",
+        "call_id": "call_6088d4f687e0",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_6088d4f687e0"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [],
+    "verdict": "ok"
+   },
+   {
+    "at": 3.4,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.753
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_02813ef2282b/fnc_0",
+        "type": "function_call",
+        "call_id": "call_d913ff9c218e",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_d913ff9c218e"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [],
+    "verdict": "ok"
+   },
+   {
+    "at": 3.5,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.753
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_74d216866056/fnc_0",
+        "type": "function_call",
+        "call_id": "call_b0361566334b",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_b0361566334b"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [],
+    "verdict": "ok"
+   },
+   {
+    "at": 3.6,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.753
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_839d1b42278f/fnc_0",
+        "type": "function_call",
+        "call_id": "call_621fafeda1d9",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_621fafeda1d9"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [],
+    "verdict": "ok"
+   },
+   {
+    "at": 3.7,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.753
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_3910c94f36ff/fnc_0",
+        "type": "function_call",
+        "call_id": "call_e9b25bf9a0f6",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_e9b25bf9a0f6"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [],
+    "verdict": "ok"
+   },
+   {
+    "at": 3.8,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.755
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_a9d6161e4f86/fnc_0",
+        "type": "function_call",
+        "call_id": "call_27505c6d8ad7",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_27505c6d8ad7"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you.",
+      "tool_calls": [
+       {
+        "id": "call_27505c6d8ad7",
+        "type": "function",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        }
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "tool_call_id": "call_27505c6d8ad7",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 3.9,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.755
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_5d8f6c311f27/fnc_0",
+        "type": "function_call",
+        "call_id": "call_3d25852d400f",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_3d25852d400f"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you.",
+      "tool_calls": [
+       {
+        "id": "call_3d25852d400f",
+        "type": "function",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        }
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "tool_call_id": "call_3d25852d400f",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 4.0,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.714
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_9c6ac0af6562/fnc_0",
+        "type": "function_call",
+        "call_id": "call_6a1723813bec",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_6a1723813bec"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you.",
+      "tool_calls": [
+       {
+        "id": "call_6a1723813bec",
+        "type": "function",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        }
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "tool_call_id": "call_6a1723813bec",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 4.1,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.737
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_526482ed7fcc/fnc_0",
+        "type": "function_call",
+        "call_id": "call_11701690fe1a",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_11701690fe1a"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you.",
+      "tool_calls": [
+       {
+        "id": "call_11701690fe1a",
+        "type": "function",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        }
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "tool_call_id": "call_11701690fe1a",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 4.2,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.737
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_ba1d7f40e4f5/fnc_0",
+        "type": "function_call",
+        "call_id": "call_d456e27f185f",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_d456e27f185f"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you.",
+      "tool_calls": [
+       {
+        "id": "call_d456e27f185f",
+        "type": "function",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        }
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "tool_call_id": "call_d456e27f185f",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 4.3,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.737
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_43a8acd26f54/fnc_0",
+        "type": "function_call",
+        "call_id": "call_ad58bc6db79d",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_ad58bc6db79d"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you.",
+      "tool_calls": [
+       {
+        "id": "call_ad58bc6db79d",
+        "type": "function",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        }
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "tool_call_id": "call_ad58bc6db79d",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 4.4,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.737
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_6286cf62be5f/fnc_0",
+        "type": "function_call",
+        "call_id": "call_7b338b204316",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_7b338b204316"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you.",
+      "tool_calls": [
+       {
+        "id": "call_7b338b204316",
+        "type": "function",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        }
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "tool_call_id": "call_7b338b204316",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   },
+   {
+    "at": 4.5,
+    "bookings": 1,
+    "misinformed": false,
+    "told": "",
+    "unheard": [],
+    "unrecorded": [],
+    "booked_at": [
+     0.728
+    ],
+    "record": [
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you."
+     },
+     {
+      "role": "assistant",
+      "tool_calls": [
+       {
+        "id": "item_66d48fe3c175/fnc_0",
+        "type": "function_call",
+        "call_id": "call_00d0330f5239",
+        "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}",
+        "name": "book_table",
+        "extra": {}
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}",
+      "tool_call_id": "call_00d0330f5239"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     }
+    ],
+    "next_prompt": [
+     {
+      "role": "system",
+      "content": "You book restaurant tables by phone."
+     },
+     {
+      "role": "user",
+      "content": "Please book a table for two at seven tonight."
+     },
+     {
+      "role": "assistant",
+      "content": "One moment while I book that for you.",
+      "tool_calls": [
+       {
+        "id": "call_00d0330f5239",
+        "type": "function",
+        "function": {
+         "name": "book_table",
+         "arguments": "{\"party_size\": 2, \"time\": \"19:00\"}"
+        }
+       }
+      ]
+     },
+     {
+      "role": "tool",
+      "tool_call_id": "call_00d0330f5239",
+      "content": "{'status': 'confirmed', 'reference': 'R1'}"
+     },
+     {
+      "role": "assistant",
+      "content": "Your table for two is booked for seven tonight."
+     },
+     {
+      "role": "user",
+      "content": "Hello? Are you still there?"
+     }
+    ],
+    "verdict": "ok"
+   }
+  ]
+ }
+}
