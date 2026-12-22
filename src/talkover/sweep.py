@@ -103,15 +103,27 @@ async def one_call(run, world: World, at: float | None, timing: Timing) -> tuple
 
 
 async def sweep(
-    run, *, timing: Timing | None = None, step: float = 0.1, workers: int = 8, progress=None
+    run,
+    *,
+    timing: Timing | None = None,
+    step: float = 0.1,
+    start: float | None = None,
+    end: float | None = None,
+    repeat: int = 1,
+    workers: int = 8,
+    progress=None,
 ) -> tuple[Outcome, list[Outcome]]:
-    """Return the outcome of an uninterrupted call and of one call per interruption time."""
+    """Return the outcome of an uninterrupted call and of one call per interruption time.
+
+    `start`, `end` and `repeat` zoom in on part of the call, to look for rare races.
+    """
     timing = timing or Timing()
     async with World() as world:
         base, call = await one_call(run, world, None, timing)
         if base.verdict != "ok" or base.unheard or base.unrecorded:
             raise RuntimeError(f"the uninterrupted call is already wrong: {base.to_dict()}")
-        end = call.heard[-1][0]
+        start = step if start is None else start
+        end = call.heard[-1][0] if end is None else end
         gate = asyncio.Semaphore(workers)
 
         async def limited(at: float) -> Outcome:
@@ -121,5 +133,6 @@ async def sweep(
                 progress(outcome)
             return outcome
 
-        times = [round(i * step, 3) for i in range(1, int(end / step) + 1)]
+        count = int((end - start) / step + 1e-6) + 1
+        times = [round(start + i * step, 3) for i in range(count) for _ in range(repeat)]
         return base, list(await asyncio.gather(*(limited(t) for t in times)))

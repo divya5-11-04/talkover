@@ -49,6 +49,9 @@ def main(argv: list[str] | None = None) -> int:
     r = commands.add_parser("run", help="sweep one or more setups")
     r.add_argument("setups", nargs="+", choices=SETUPS)
     r.add_argument("--step", type=float, default=0.1, help="seconds between interruptions")
+    r.add_argument("--from", type=float, dest="start", help="first interruption, in seconds")
+    r.add_argument("--to", type=float, dest="end", help="last interruption, in seconds")
+    r.add_argument("--repeat", type=int, default=1, help="calls per interruption time")
     r.add_argument("--commit", type=float, default=0.5, help="seconds until the booking is made")
     r.add_argument("--respond", type=float, default=0.5, help="seconds from then to the response")
     r.add_argument("--workers", type=int, default=8, help="simultaneous calls")
@@ -66,7 +69,15 @@ def main(argv: list[str] | None = None) -> int:
         run = load(name)
         _quiet()
         base, outcomes = asyncio.run(
-            sweep(run, timing=timing, step=args.step, workers=args.workers)
+            sweep(
+                run,
+                timing=timing,
+                step=args.step,
+                start=args.start,
+                end=args.end,
+                repeat=args.repeat,
+                workers=args.workers,
+            )
         )
         counts = {k: sum(o.verdict == k for o in outcomes) for k in MARK}
         off = sum(max(len(o.unheard), len(o.unrecorded)) > 1 for o in outcomes)
@@ -74,7 +85,7 @@ def main(argv: list[str] | None = None) -> int:
         bad = bad or counts["double"] > 0 or counts["none"] > 0 or misinformed > 0
         title = args.label or f"{SETUPS[name][2]} ({_version(name)})"
         print(f"\n{title}")
-        print(f"  {_draw(outcomes)}  one mark per {args.step:g} s")
+        print(f"  {_draw(outcomes)}  one mark per call, {args.step:g} s apart")
         print(
             f"  double booking: {counts['double']} of {len(outcomes)}   "
             f"model misinformed: {misinformed}   no booking: {counts['none']}   "

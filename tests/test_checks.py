@@ -60,6 +60,13 @@ def test_model_only_books_when_it_believes_nothing_is_booked():
     assert scripted_reply([tool('{"status": "confirmed"}')]).tool_args is None
 
 
+async def test_part_of_a_call_can_be_repeated():
+    _, result = await sweep(
+        load("toy-wait"), timing=FAST, step=0.1, start=0.3, end=0.5, repeat=2, workers=6
+    )
+    assert [o.at for o in result] == [0.3, 0.3, 0.4, 0.4, 0.5, 0.5]
+
+
 @pytest.mark.parametrize("chunk", [100, 640, 5000])
 def test_decoder_reads_words_however_audio_is_chunked(chunk):
     call = Call(Timing(word=0.1))
