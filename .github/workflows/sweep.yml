@@ -1,0 +1,57 @@
+name: Sweep
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        setup: [pipecat, pipecat-keep, livekit, livekit-hold]
+        tool: [short, long]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - run: pip install -e ".[pipecat,livekit]"
+      # Exit code 1 means the sweep found a problem, which is a result and not an error.
+      - run: |
+          args=""; [ "${{ matrix.tool }}" = long ] && args="--commit 4 --respond 4"
+          talkover run ${{ matrix.setup }} $args --json out/${{ matrix.tool }}-${{ matrix.setup }}.json || [ $? -eq 1 ]
+          test -f out/${{ matrix.tool }}-${{ matrix.setup }}.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.tool }}-${{ matrix.setup }}
+          path: out/
+  real-model:
+    needs: sweep
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        model: ["llama3.1:8b", "qwen2.5:7b"]
+        setup: [pipecat, livekit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e .
+      - uses: actions/download-artifact@v4
+        with:
+          name: short-${{ matrix.setup }}
+          path: out
+      - run: curl -fsSL https://ollama.com/install.sh | sh
+      - run: ollama pull ${{ matrix.model }}
+      - id: name
+        run: echo "file=model-$(echo '${{ matrix.model }}' | tr ':' '-')-${{ matrix.setup }}" >> "$GITHUB_OUTPUT"
+      - run: python scripts/ask_model.py out/short-${{ matrix.setup }}.json ${{ matrix.model }} out/${{ steps.name.outputs.file }}.json 20
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.name.outputs.file }}
+          path: out/model-*.json

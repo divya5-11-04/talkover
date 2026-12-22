@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "talkover"
+version = "0.1.0"
+description = "Interrupt a voice agent at every moment and count what it did twice"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = ["aiohttp>=3.9"]
+
+[project.optional-dependencies]
+pipecat = ["pipecat-ai[openai]>=1.19,<2"]
+livekit = ["livekit-agents>=1.9.6,<2", "livekit-plugins-openai>=1.9.6,<2"]
+dev = ["pytest>=8", "pytest-asyncio>=0.24", "ruff>=0.8"]
+
+[project.scripts]
+talkover = "talkover.cli:main"
+
+[tool.ruff]
+line-length = 100
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
